@@ -126,6 +126,7 @@ pub use error::Error;
 pub use field::Field;
 pub use multipart::Multipart;
 pub use size_limit::SizeLimit;
+pub use save::save_to_dir;
 
 #[cfg(feature = "log")]
 macro_rules! trace {
@@ -145,6 +146,7 @@ mod error;
 mod field;
 mod helpers;
 mod multipart;
+mod save;
 mod size_limit;
 
 /// A Result type often returned from methods that can have `multer` errors.
